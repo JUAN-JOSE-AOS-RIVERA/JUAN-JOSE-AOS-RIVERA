@@ -52,7 +52,7 @@ I turn LLMs into production software, end to end: LLM and RAG backends, voice ag
 
 ### 📫 Get in touch
 
-Open to new opportunities in **AI engineering** and **software engineering** (remote or hybrid).
+Open to new opportunities in **AI engineering** and **software engineering** (remote).
 
 <!-- Añade aquí tus enlaces, por ejemplo:
 [LinkedIn](https://www.linkedin.com/in/TU-USUARIO) · [Email](mailto:tu@email.com) · [Pygmalion](https://pygmalion.cloud)
