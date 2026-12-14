@@ -4,7 +4,7 @@
 
 I turn LLMs into production software, end to end: LLM and RAG backends, voice agents, MLOps pipelines and the web frontends that put them in front of users. I currently work as an AI Software Engineer at **Alisys**, and I run **Pygmalion**, a small software development and automation consultancy.
 
-> 🇪🇸 Ingeniero de software especializado en IA. Trabajo en español e inglés.
+> 🌍 AI Software Engineer — working in English and Spanish.
 
 ---
 
@@ -25,7 +25,7 @@ I turn LLMs into production software, end to end: LLM and RAG backends, voice ag
 | [**Intelligent Detection Platform**](https://github.com/JUAN-JOSE-AOS-RIVERA/mlpipeline) | End-to-end MLOps reference platform: training → MLflow registry → FastAPI inference → drift dashboard, all from one `docker-compose up` | scikit-learn, MLflow, DVC, FastAPI, Angular 22, PostgreSQL, Grafana, GitHub Actions |
 | [**Offline Local LLM + RAG**](https://github.com/JUAN-JOSE-AOS-RIVERA/Offline-Local-LLM-Application) | Privacy-first chatbot that runs fully offline: local models, document RAG over PDFs, streaming responses | Ollama, FastAPI, React 19, Tailwind v4, SQLite |
 | [**Tera-pi**](https://github.com/JUAN-JOSE-AOS-RIVERA/tera-pi) | Hands-free voice wellbeing assistant with session memory, validated progress questionnaires and a tested, fixed-text crisis protocol | Python, ElevenLabs, Docker, ADR-driven design |
-| [**Gestor de Tareas (MCP)**](https://github.com/JUAN-JOSE-AOS-RIVERA/gestor-de-tareas) | MCP server that lets AI assistants track tasks, bugs and debugging history over a local SQLite store | TypeScript, MCP, SQLite (WAL) |
+| [**Task Manager (MCP)**](https://github.com/JUAN-JOSE-AOS-RIVERA/gestor-de-tareas) | MCP server that lets AI assistants track tasks, bugs and debugging history over a local SQLite store | TypeScript, MCP, SQLite (WAL) |
 
 ### 🛠️ Tech stack
 
@@ -54,6 +54,6 @@ I turn LLMs into production software, end to end: LLM and RAG backends, voice ag
 
 Open to new opportunities in **AI engineering** and **software engineering** (remote).
 
-<!-- Añade aquí tus enlaces, por ejemplo:
-[LinkedIn](https://www.linkedin.com/in/TU-USUARIO) · [Email](mailto:tu@email.com) · [Pygmalion](https://pygmalion.cloud)
+<!-- Add your links here, for example:
+[LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME) · [Email](mailto:your@email.com) · [Pygmalion](https://pygmalion.cloud)
 -->
